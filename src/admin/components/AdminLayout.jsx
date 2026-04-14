@@ -4,27 +4,17 @@ import AdminHeader from "./AdminHeader";
 
 const AdminLayout = () => {
   return (
-    // ===== Layout Wrapper =====
-    <div className="bg-[#F6F8F4]">
+    <div className="min-h-screen bg-[#F5F7F3]">
       <div className="flex min-h-screen">
-
-        {/* ===== Sidebar ===== */}
         <AdminSidebar />
 
-        {/* ===== Main Content ===== */}
-        <main className="flex-1 min-w-0">
-
-          {/* Header */}
+        <div className="flex min-h-screen flex-1 flex-col">
           <AdminHeader />
 
-          {/* Page Content */}
-          <div className="px-6 pt-6 pb-10 xl:px-8">
-            <div className="mx-auto w-full max-w-[1280px]">
-              <Outlet />
-            </div>
-          </div>
-
-        </main>
+          <main className="flex-1 px-8 py-7">
+            <Outlet />
+          </main>
+        </div>
       </div>
     </div>
   );
